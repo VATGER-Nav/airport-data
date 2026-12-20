@@ -23,6 +23,16 @@ url = "https://forums.x-plane.org/index.php?/files/file/42808-eddn-nuernberg-int
 
 [[airport.links]]
 category = "Scenery"
+name = "X-Plane Payware by Captain7"
+url = "https://www.aerosoft.com/en/shop/flight/x-plane/x-plane-11/sceneries/xp-europe/3028/eddn-nuremberg-xp"
+
+[[airport.links]]
+category = "Scenery"
+name = "MSFS Freeware by Mikerosoft"
+url = "https://flightsim.to/addon/102579/eddn-airport-nurnberg-nuremberg-alpha"
+
+[[airport.links]]
+category = "Scenery"
 name = "MSFS Payware by FREDS-Airports"
 url = "https://www.freds-airports.de/eddn-airport-nuernberg/"
 
@@ -30,3 +40,8 @@ url = "https://www.freds-airports.de/eddn-airport-nuernberg/"
 category = "Scenery"
 name = "MSFS Payware by Captain7"
 url = "https://www.aerosoft.com/de/shop/flight/microsoft-flight-simulator/msfs-szenerien/msfs-europa/3749/aerosoft/captain7-airport-nuernberg"
+
+[[airport.links]]
+category = "Scenery"
+name = "MSFS Payware by Atelic"
+url = "https://secure.simmarket.com/de/products/nuremberg-airport-eddn-msfs24"
